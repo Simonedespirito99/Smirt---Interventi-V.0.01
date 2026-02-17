@@ -16,7 +16,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
 
-    <!-- Tailwind via CDN -->
+    <!-- Tailwind via CDN per stili rapidi -->
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     <script>
         window.tailwind.config = {
@@ -47,10 +47,10 @@
   }
 }
 </script>
-<link rel="stylesheet" href="/index.css">
 </head>
 <body class="bg-[#0f1923] text-white font-sans antialiased overflow-hidden">
     <div id="root" class="h-[100dvh]"></div>
+    <!-- Vite processerà index.tsx e risolverà tutti gli import correttamente -->
     <script type="module" src="/index.tsx"></script>
 </body>
 </html>
